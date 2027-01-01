@@ -76,7 +76,7 @@ If all of that fails you see a warning with the link to [your pods](https://cons
 
 ## Runpod template (no Python needed)
 
-[**Open the template on Runpod**](https://console.runpod.io/deploy?template=5ceca5259y@@TEMPLATE@@ref=tn5iu6k6)
+[**Open the template on Runpod**](https://console.runpod.io/deploy?template=5ceca5259y&ref=tn5iu6k6)
 
 Set these variables, then deploy:
 
