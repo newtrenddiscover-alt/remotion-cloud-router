@@ -76,7 +76,7 @@ Hiçbiri işe yaramazsa [pod sayfana](https://console.runpod.io/pods) bağlantı
 
 ## Runpod şablonu (Python gerekmez)
 
-[**Şablonu Runpod'da aç**](@@TEMPLATE@@)
+[**Şablonu Runpod'da aç**](https://console.runpod.io/deploy?template=5ceca5259y@@TEMPLATE@@ref=tn5iu6k6)
 
 Şu değişkenleri doldurup başlat:
 

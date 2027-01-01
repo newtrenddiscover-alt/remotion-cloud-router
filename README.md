@@ -76,7 +76,7 @@ If all of that fails you see a warning with the link to [your pods](https://cons
 
 ## Runpod template (no Python needed)
 
-[**Open the template on Runpod**](@@TEMPLATE@@)
+[**Open the template on Runpod**](https://console.runpod.io/deploy?template=5ceca5259y@@TEMPLATE@@ref=tn5iu6k6)
 
 Set these variables, then deploy:
 
@@ -99,7 +99,7 @@ The pod's log prints a private link with progress and a download button. Downloa
 {"input": {"project_url": "https://github.com/you/your-video", "composition": "Main", "scale": 1, "upload_url": "https://presigned-put-link"}}
 ```
 
-Files up to 7 MB come back as `video_base64`. Bigger ones need `upload_url`, a presigned PUT link of S3, R2 or similar.
+Files up to 7 MB come back as `video_base64`. Bigger ones need `upload_url`, a presigned PUT link of S3, R2 or similar. This worker is new: the command line and the template have been run on real GPUs, the Serverless worker has not yet.
 
 ## Security
 
