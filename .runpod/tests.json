@@ -1,0 +1,6 @@
+{
+  "tests": [
+    {"name": "example_90_frames_quarter_size", "input": {"composition": "Main", "scale": 0.25}, "timeout": 600000}
+  ],
+  "config": {"gpuTypeId": "NVIDIA RTX A4000", "gpuCount": 1}
+}

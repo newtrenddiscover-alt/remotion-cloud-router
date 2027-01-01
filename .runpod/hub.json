@@ -1,0 +1,12 @@
+{
+  "title": "Remotion GPU Render",
+  "description": "Render a Remotion project to MP4 with GPU-accelerated Chrome (angle-egl), parallel chunks, bt709 colour and a frame-count check.",
+  "type": "serverless",
+  "category": "video",
+  "config": {
+    "runsOn": "GPU",
+    "containerDiskInGb": 30,
+    "gpuCount": 1,
+    "gpuIds": "AMPERE_16,AMPERE_24,ADA_24"
+  }
+}
