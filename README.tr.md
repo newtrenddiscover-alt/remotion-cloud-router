@@ -12,6 +12,8 @@ python router.py plan         # ücretsiz: stoktaki kartlar ve bütçenin kaç d
 python router.py render --dir example --comp Main --out example.mp4
 ```
 
+Kod bilmiyor musun? Bu sayfanın linkini bilgisayarında çalışan yapay zekâ aracına (Claude Code, Codex, Antigravity) ver ve "Bu sistemi benim projeme kur" yaz. [AGENTS.md](AGENTS.md) dosyasındaki adımları izler. Runpod anahtarını `.env` dosyasına kendin yaz, sohbete yapıştırma.
+
 Gerekenler: Python 3.10 ya da üstü ve bir Runpod anahtarı. Node, Docker, AWS ya da ekran kartı gerekmez. Windows'ta `cp` yerine `copy` yaz.
 
 ## Gerçek bir deneme

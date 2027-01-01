@@ -12,6 +12,8 @@ python router.py plan         # free: which cards are in stock, and how long you
 python router.py render --dir example --comp Main --out example.mp4
 ```
 
+Not a coder? Give this repository's link to your AI coding agent (Claude Code, Codex, Antigravity) and write: "Set this up for my project." It will follow [AGENTS.md](AGENTS.md). Put your Runpod key into the `.env` file yourself, never into the chat.
+
 You need Python 3.10 or newer and a Runpod key. You do not need Node, Docker, AWS or a GPU.
 
 ## What one real run looks like
